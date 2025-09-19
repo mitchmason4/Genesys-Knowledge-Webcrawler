@@ -1,0 +1,15 @@
+{
+  "genesys_cloud": {
+    "client_id": "965b7794-4f51-4cce-93e4-bdbee5b43d6d",
+    "client_secret": "FoQJ6-1yLpx5XGDc4hNIw7l6v2LKyxoehSqFbaDt-ho",
+    "environment": "mypurecloud.com",
+    "knowledge_base_id": "45bcca2b-2d16-4e8b-ba3e-982083def51e"
+
+  },
+  "crawler_settings": {
+    "max_pages": 50,
+    "delay_seconds": 1.0,
+    "max_chunk_size": 2000,
+    "chunk_overlap": 200
+  }
+}

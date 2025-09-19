@@ -1,0 +1,2 @@
+articleId,state,title,contentId,content,contentName,contentPriority
+"8d2d05c0-86da-4441-b0f8-75b929699220",Draft,"Sample title","26cbab4e-7c9a-45a4-998b-3bc9373c6327","{""blocks"":[{""type"":""Paragraph"",""paragraph"":{""blocks"":[{""type"":""Text"",""text"":{""text"":""Sample content""}}],""properties"":{""fontType"":""Paragraph""}}}]}",Default,1
